@@ -1,10 +1,10 @@
 name: Build APK
 on: workflow_dispatch
 env:
-  API_KEY: "PASTE_WEB_API_KEY"
-  APP_ID: "PASTE_APP_ID"
-  SENDER_ID: "PASTE_PROJECT_NUMBER"
-  PROJECT_ID: "PASTE_PROJECT_ID"
+  API_KEY: "AIzaSyCe17ol1nXlv5FeJwC2-MeLognkifB0WuQ"
+  APP_ID: "1:198617126265:android:fe69e727e6f847577cba8""
+  SENDER_ID: "198617126265"
+  PROJECT_ID: "zuptok-9721f"
 jobs:
   apk:
     runs-on: ubuntu-latest
