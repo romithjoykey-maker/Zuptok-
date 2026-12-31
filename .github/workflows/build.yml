@@ -1,4 +1,4 @@
-name: Build APK
+Build APK
 on:
   workflow_dispatch:
 jobs:
@@ -38,3 +38,4 @@ jobs:
         with:
           name: app-release
           path: "**/build/app/outputs/flutter-apk/app-release.apk"
+ 
