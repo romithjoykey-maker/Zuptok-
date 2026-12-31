@@ -1,4 +1,4 @@
-Build APK
+name: Build APK
 on:
   workflow_dispatch:
 jobs:
@@ -31,11 +31,18 @@ jobs:
             cd app
           fi
           sed -i 's/android:label="[^"]*"/android:label="ZupTok"/' android/app/src/main/AndroidManifest.xml || true
-          sed -i 's/name: .*/name: zuptok/' pubspec.yaml || true
+          python3 -c "
+          import pathlib
+          p = pathlib.Path('lib/main.dart')
+          t = p.read_text()
+          t = t.replace('await Firebase.initializeApp(', 'try { await Firebase.initializeApp(')
+          t = t.replace('options: DefaultFirebaseOptions.currentPlatform', 'options: DefaultFirebaseOptions.currentPlatform) ; } catch (e) { print(\"Firebase skip: \$e\"); } // patched')
+          p.write_text(t)
+          print('patched main.dart')
+          "
           flutter pub get
           flutter build apk --release
       - uses: actions/upload-artifact@v4
         with:
           name: app-release
           path: "**/build/app/outputs/flutter-apk/app-release.apk"
- 
