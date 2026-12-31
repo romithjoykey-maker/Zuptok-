@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "668577998583",
+    "project_id": "zuptok",
+    "storage_bucket": "zuptok.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668577998583:android:0cfbaa973c9ff46fe215f2",
+        "android_client_info": {
+          "package_name": "com.zuptok.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApPIq93KQJ0kyfac0RQGc-vwo9_3auup8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
